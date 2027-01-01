@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Beginner Boot Camp (November) — Secure Your Seat | Bitcoin Army</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:wght@400;500;600;700&family=DM+Mono:wght@400;500&display=swap');
+  :root{
+    --black:#f6f2e9; --black-2:#f6f2e9; --black-3:#f6f2e9;
+    --orange:#7d6430; --orange-hot:#7d6430;
+    --off:#10131a; --dim:#5d5a52; --line:rgba(125,100,48,0.22); --green:#2f6b45;
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; color:var(--off); font-family:'Barlow',sans-serif; line-height:1.55;
+    background:
+      radial-gradient(900px 500px at 10% -10%, rgba(125,100,48,0.1), transparent 60%),
+      repeating-linear-gradient(135deg, rgba(75,83,32,.10) 0 40px, transparent 40px 80px),
+      var(--black);
+  }
+  .wrap{max-width:760px; margin:0 auto; padding:0 22px 90px}
+  header.top{max-width:760px; margin:0 auto; padding:24px 22px; border-bottom:1px solid var(--line); display:flex; justify-content:space-between; align-items:center}
+  .brand{font-family:'Bebas Neue',sans-serif; font-size:28px; letter-spacing:.08em}
+  .brand span{color:var(--orange)}
+  .tag{font-family:'DM Mono',monospace; font-size:11px; letter-spacing:.14em; color:var(--dim); text-transform:uppercase}
+  .hero{text-align:center; padding:50px 0 24px}
+  .eyebrow{font-family:'DM Mono',monospace; font-size:12px; letter-spacing:.2em; color:var(--green); text-transform:uppercase}
+  h1{font-family:'Bebas Neue',sans-serif; font-weight:400; font-size:clamp(40px,8vw,64px); line-height:1; margin:14px 0 10px}
+  h1 em{font-style:normal; color:var(--orange)}
+  .sub{color:var(--dim); font-size:18px; max-width:560px; margin:0 auto}
+  .brief{display:flex; flex-wrap:wrap; gap:10px; justify-content:center; margin:24px 0 0}
+  .brief div{border:1px solid var(--line); background:var(--black-2); padding:8px 14px; border-radius:4px; font-family:'DM Mono',monospace; font-size:12px; letter-spacing:.08em; text-transform:uppercase}
+  .brief b{color:var(--orange); font-weight:500}
+  h2{font-family:'Bebas Neue',sans-serif; font-weight:400; font-size:34px; letter-spacing:.04em; margin:34px 0 4px; text-align:center}
+  .lead{color:var(--dim); text-align:center; margin:0 0 6px}
+  .opt{background:var(--black-2); border:1px solid var(--line); border-radius:8px; padding:24px; margin-top:18px}
+  .head{display:flex; justify-content:space-between; align-items:flex-start; gap:12px; flex-wrap:wrap}
+  .name{font-family:'Bebas Neue',sans-serif; font-size:28px; letter-spacing:.05em}
+  .off{font-family:'DM Mono',monospace; font-size:11px; letter-spacing:.12em; color:#f6f2e9; background:var(--orange); padding:4px 9px; border-radius:3px; text-transform:uppercase}
+  .price{font-family:'Bebas Neue',sans-serif; font-size:40px; color:var(--orange); line-height:1; margin:6px 0 10px}
+  .price s{color:var(--dim); font-size:24px; margin-right:10px}
+  .desc{color:var(--dim); font-size:15px; margin:0 0 14px}
+  .btn{display:block; padding:15px; background:var(--orange); color:#f6f2e9; border-radius:4px; font-family:'Bebas Neue',sans-serif; font-size:22px; letter-spacing:.08em; text-align:center; text-decoration:none}
+  .btn:hover{background:var(--orange-hot)}
+  .addr{margin-top:12px; background:var(--black); border:1px solid #d8cfbb; border-radius:4px; padding:12px 14px}
+  .addr .chain{font-family:'DM Mono',monospace; font-size:11px; letter-spacing:.14em; color:var(--orange); text-transform:uppercase}
+  .addr .row{display:flex; gap:10px; align-items:center; justify-content:space-between; margin-top:4px}
+  .addr code{font-family:'DM Mono',monospace; font-size:13px; word-break:break-all; color:var(--off)}
+  .copy{flex:none; background:transparent; color:var(--orange); border:1px solid var(--orange); border-radius:3px; padding:6px 12px; font-family:'DM Mono',monospace; font-size:12px; cursor:pointer}
+  .copy.ok{background:var(--green); border-color:var(--green); color:#f6f2e9}
+  .fine{color:var(--dim); font-size:14px; margin-top:14px}
+  .fine b{color:var(--off)}
+  footer{text-align:center; font-family:'DM Mono',monospace; font-size:12px; letter-spacing:.14em; color:var(--dim); padding:40px 0 0; text-transform:uppercase}
+</style>
+<link rel="stylesheet" href="bws-theme-BWSSite.css"><style>
+body{font-family:EB,Georgia,serif!important}
+h1,h2,h3,h4{font-family:CG,Georgia,serif!important;font-weight:500!important;letter-spacing:normal}
+.site-header,.site-footer,body>footer{display:none!important}
+button,.btn,input[type=submit]{border-radius:2px!important}
+</style><script defer src="bws-theme-BWSSite.js"></script></head>
+<body><div class="bwsx bwsx-top"><div class="bwsx-util"><a href="index.html#enroll">Enroll</a><a href="events-BWSSite.html">Visit</a><a href="donate-BWSSite.html">Support</a></div><div class="bwsx-head"><a class="bwsx-word" href="index.html">Block Wall Street<small>ACADEMY</small></a><div class="bwsx-nav"><a href="programs-BWSSite.html">Programs</a><a href="tools-BWSSite.html">Tools</a><a href="membership-BWSSite.html">Membership</a><a href="community-BWSSite.html">Community</a><a href="about-BWSSite.html">About</a><a href="members-BWSSite.html">Sign In</a></div></div></div>
+<style id="bf-css">.bf-bar{background:linear-gradient(90deg,#f6f2e9,#f6f2e9 50%,#f6f2e9);border-bottom:1px solid #7d6430;color:#10131a;font-size:14px;line-height:1.4}.bf-in{max-width:1180px;margin:0 auto;padding:10px 18px;display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;justify-content:center;text-align:center}.bf-tag{background:#7d6430;color:#f6f2e9;font-weight:800;letter-spacing:.08em;text-transform:uppercase;font-size:12px;padding:4px 10px;border-radius:999px}.bf-cd{display:flex;gap:6px}.bf-cd span{background:rgba(125,100,48,0.12);border:1px solid rgba(125,100,48,0.45);border-radius:8px;padding:3px 8px;min-width:48px;font-variant-numeric:tabular-nums}.bf-cd b{color:#7d6430;font-size:16px}.bf-cd small{display:block;font-size:10px;opacity:.7;text-transform:uppercase}</style>
+<div class="bf-bar" id="bfBar" role="region" aria-label="Black Friday sale"><div class="bf-in"><span class="bf-tag">Black Friday Sale</span><span>This price is a Black Friday sale price. Sale ends Monday at 12:00 AM Central.</span><div class="bf-cd"><span><b id="bfD">0</b><small>days</small></span><span><b id="bfH">0</b><small>hours</small></span><span><b id="bfM">0</b><small>min</small></span><span><b id="bfS">0</b><small>sec</small></span></div></div></div>
+<script>(function(){var END=Date.UTC(2026,11,1,6,0,0),bar=document.getElementById('bfBar');function t(){var l=END-Date.now();if(l<=0){bar.style.display='none';return false;}var s=Math.floor(l/1000);document.getElementById('bfD').textContent=Math.floor(s/86400);document.getElementById('bfH').textContent=Math.floor(s%86400/3600);document.getElementById('bfM').textContent=Math.floor(s%3600/60);document.getElementById('bfS').textContent=s%60;return true;}if(t()){var i=setInterval(function(){if(!t())clearInterval(i);},1000);}})();</script>
+
+<header class="top">
+  <div class="brand">BITCOIN <span>ARMY</span></div>
+  <div class="tag">Block Wall Street</div>
+</header>
+
+<div class="wrap">
+  <section class="hero">
+    <div class="eyebrow">RSVP Confirmed</div>
+    <h1>YOU'RE ON THE LIST.<br><em>NOW LOCK IN YOUR SPOT.</em></h1>
+    <p class="sub">Your RSVP holds your place — payment confirms it. Spaces in the November Beginner Boot Camp are limited. Every session is live, hands-on and recorded, with an interactive course for each of the 8 days.</p>
+    <div class="brief">
+      <div>Program <b>Beginner Boot Camp</b></div>
+      <div>Duration <b>4 Weeks / 8 Days</b></div>
+      <div>Starts <b>Tue, Nov 10</b></div>
+      <div>Schedule <b>Tue &amp; Thu, 8 PM CST</b></div>
+      <div>Full Price <b>$650</b></div>
+    </div>
+  </section>
+
+  <h2>Three ways to pay</h2>
+  <p class="lead">Chime and crypto come with a built-in discount for skipping card fees.</p>
+  <p class="lead"><strong>Payment plans are available.</strong> If paying all at once doesn't work for you, <a href="about-BWSSite.html#contact">contact us</a> and we'll set one up.</p>
+
+  <div class="opt">
+    <div class="head"><div class="name">Card / Stripe</div></div>
+    <div class="price">$650.00</div>
+    <a class="btn" href="https://buy.stripe.com/7sY14p5zy2ir32S0AE2sM0v" target="_blank" rel="noopener">Pay with Card →</a>
+  </div>
+
+  <div class="opt">
+    <div class="head"><div class="name">Chime (P2P)</div><div class="off">10% off</div></div>
+    <div class="price"><s>$650.00</s>$585.00</div>
+    <p class="desc">Send $585 via Chime P2P and note "Beginner Boot Camp" in the memo so we can match your payment to your RSVP.</p>
+    <a class="btn" href="https://app.chime.com/link/qr?u=Amir-Hodari-el" target="_blank" rel="noopener">Open Chime →</a>
+  </div>
+
+  <div class="opt">
+    <div class="head"><div class="name">Crypto</div><div class="off">15% off</div></div>
+    <div class="price"><s>$650.00</s>$552.50</div>
+
+    <div class="addr"><div class="chain">SOL</div>
+      <div class="row"><code>HjUtHhcpLc9a5yAAAeGzTaidmgNh6CL3PNLE6TTLYXEV</code><button class="copy" type="button" data-copy="HjUtHhcpLc9a5yAAAeGzTaidmgNh6CL3PNLE6TTLYXEV">Copy</button></div></div>
+    <div class="addr"><div class="chain">EVM</div>
+      <div class="row"><code>0x5FC836a0518973D7FE20081F7b19EE207E6b324C</code><button class="copy" type="button" data-copy="0x5FC836a0518973D7FE20081F7b19EE207E6b324C">Copy</button></div></div>
+    <div class="addr"><div class="chain">BTC</div>
+      <div class="row"><code>bc1qayrmw6xnljvfe4kk7k740tzh55smww3mx0u7e8</code><button class="copy" type="button" data-copy="bc1qayrmw6xnljvfe4kk7k740tzh55smww3mx0u7e8">Copy</button></div></div>
+
+    <p class="fine"><b>EVM address works across ETH, Base, Polygon, Avalanche, and Robinhood Chain.</b> Send the equivalent of $552.50 at time of transfer, and forward your transaction hash so we can confirm your seat.</p>
+  </div>
+
+  <p class="fine" style="text-align:center">Questions about payment or your spot? Reply to your RSVP confirmation email.</p>
+  <footer>The Bitcoin Army builds.</footer>
+</div>
+
+<script>
+document.querySelectorAll('.copy').forEach(function(b){
+  b.addEventListener('click', function(){
+    var t = b.getAttribute('data-copy');
+    function done(){ b.textContent='Copied'; b.classList.add('ok'); setTimeout(function(){b.textContent='Copy'; b.classList.remove('ok');},1500); }
+    if(navigator.clipboard && navigator.clipboard.writeText){ navigator.clipboard.writeText(t).then(done); }
+    else { var ta=document.createElement('textarea'); ta.value=t; document.body.appendChild(ta); ta.select(); document.execCommand('copy'); document.body.removeChild(ta); done(); }
+  });
+});
+</script>
+<div class="bwsx bwsx-foot"><svg class="bwsx-seal" viewBox="0 0 400 400" role="img" aria-label="Seal of Block Wall Street Academy"><g fill="none" stroke="#b79a5b" stroke-width="1"><circle cx="200" cy="200" r="190"/><circle cx="200" cy="200" r="172"/><circle cx="200" cy="200" r="128"/><circle cx="200" cy="200" r="122"/><line x1="200" y1="14" x2="200" y2="24" transform="rotate(0 200 200)"/><line x1="200" y1="14" x2="200" y2="20" transform="rotate(3 200 200)"/><line x1="200" y1="14" x2="200" y2="20" transform="rotate(6 200 200)"/><line x1="200" y1="14" x2="200" y2="20" transform="rotate(9 200 200)"/><line x1="200" y1="14" x2="200" y2="20" transform="rotate(12 200 200)"/><line x1="200" y1="14" x2="200" y2="24" transform="rotate(15 200 200)"/><line x1="200" y1="14" x2="200" y2="20" transform="rotate(18 200 200)"/><line x1="200" y1="14" x2="200" y2="20" transform="rotate(21 200 200)"/><line x1="200" y1="14" x2="200" y2="20" transform="rotate(24 200 200)"/><line x1="200" y1="14" x2="200" y2="20" transform="rotate(27 200 200)"/><line x1="200" y1="14" x2="200" y2="24" transform="rotate(30 200 200)"/><line x1="200" y1="14" x2="200" y2="20" transform="rotate(33 200 200)"/><line x1="200" y1="14" x2="200" y2="20" transform="rotate(36 200 200)"/><line x1="200" y1="14" x2="200" y2="20" transform="rotate(39 200 200)"/><line x1="200" y1="14" x2="200" y2="20" transform="rotate(42 200 200)"/><line x1="200" y1="14" x2="200" y2="24" transform="rotate(45 200 200)"/><line x1="200" y1="14" x2="200" y2="20" transform="rotate(48 200 200)"/><line x1="200" y1="14" x2="200" y2="20" transform="rotate(51 200 200)"/><line x1="200" y1="14" x2="200" y2="20" transform="rotate(54 200 200)"/><line x1="200" y1="14" x2="200" y2="20" transform="rotate(57 200 200)"/><line x1="200" y1="14" x2="200" y2="24" transform="rotate(60 200 200)"/><line x1="200" y1="14" x2="200" y2="20" transform="rotate(63 200 200)"/><line x1="200" y1="14" x2="200" y2="20" transform="rotate(66 200 200)"/><line x1="200" y1="14" x2="200" y2="20" transform="rotate(69 200 200)"/><line x1="200" y1="14" x2="200" y2="20" transform="rotate(72 200 200)"/><line x1="200" y1="14" x2="200" y2="24" transform="rotate(75 200 200)"/><line x1="200" y1="14" x2="200" y2="20" transform="rotate(78 200 200)"/><line x1="200" y1="14" x2="200" y2="20" transform="rotate(81 200 200)"/><line x1="200" y1="14" x2="200" y2="20" transform="rotate(84 200 200)"/><line x1="200" y1="14" x2="200" y2="20" transform="rotate(87 200 200)"/><line x1="200" y1="14" x2="200" y2="24" transform="rotate(90 200 200)"/><line x1="200" y1="14" x2="200" y2="20" transform="rotate(93 200 200)"/><line x1="200" y1="14" x2="200" y2="20" transform="rotate(96 200 200)"/><line x1="200" y1="14" x2="200" y2="20" transform="rotate(99 200 200)"/><line x1="200" y1="14" x2="200" y2="20" transform="rotate(102 200 200)"/><line x1="200" y1="14" x2="200" y2="24" transform="rotate(105 200 200)"/><line x1="200" y1="14" x2="200" y2="20" transform="rotate(108 200 200)"/><line x1="200" y1="14" x2="200" y2="20" transform="rotate(111 200 200)"/><line x1="200" y1="14" x2="200" y2="20" transform="rotate(114 200 200)"/><line x1="200" y1="14" x2="200" y2="20" transform="rotate(117 200 200)"/><line x1="200" y1="14" x2="200" y2="24" transform="rotate(120 200 200)"/><line x1="200" y1="14" x2="200" y2="20" transform="rotate(123 200 200)"/><line x1="200" y1="14" x2="200" y2="20" transform="rotate(126 200 200)"/><line x1="200" y1="14" x2="200" y2="20" transform="rotate(129 200 200)"/><line x1="200" y1="14" x2="200" y2="20" transform="rotate(132 200 200)"/><line x1="200" y1="14" x2="200" y2="24" transform="rotate(135 200 200)"/><line x1="200" y1="14" x2="200" y2="20" transform="rotate(138 200 200)"/><line x1="200" y1="14" x2="200" y2="20" transform="rotate(141 200 200)"/><line x1="200" y1="14" x2="200" y2="20" transform="rotate(144 200 200)"/><line x1="200" y1="14" x2="200" y2="20" transform="rotate(147 200 200)"/><line x1="200" y1="14" x2="200" y2="24" transform="rotate(150 200 200)"/><line x1="200" y1="14" x2="200" y2="20" transform="rotate(153 200 200)"/><line x1="200" y1="14" x2="200" y2="20" transform="rotate(156 200 200)"/><line x1="200" y1="14" x2="200" y2="20" transform="rotate(159 200 200)"/><line x1="200" y1="14" x2="200" y2="20" transform="rotate(162 200 200)"/><line x1="200" y1="14" x2="200" y2="24" transform="rotate(165 200 200)"/><line x1="200" y1="14" x2="200" y2="20" transform="rotate(168 200 200)"/><line x1="200" y1="14" x2="200" y2="20" transform="rotate(171 200 200)"/><line x1="200" y1="14" x2="200" y2="20" transform="rotate(174 200 200)"/><line x1="200" y1="14" x2="200" y2="20" transform="rotate(177 200 200)"/><line x1="200" y1="14" x2="200" y2="24" transform="rotate(180 200 200)"/><line x1="200" y1="14" x2="200" y2="20" transform="rotate(183 200 200)"/><line x1="200" y1="14" x2="200" y2="20" transform="rotate(186 200 200)"/><line x1="200" y1="14" x2="200" y2="20" transform="rotate(189 200 200)"/><line x1="200" y1="14" x2="200" y2="20" transform="rotate(192 200 200)"/><line x1="200" y1="14" x2="200" y2="24" transform="rotate(195 200 200)"/><line x1="200" y1="14" x2="200" y2="20" transform="rotate(198 200 200)"/><line x1="200" y1="14" x2="200" y2="20" transform="rotate(201 200 200)"/><line x1="200" y1="14" x2="200" y2="20" transform="rotate(204 200 200)"/><line x1="200" y1="14" x2="200" y2="20" transform="rotate(207 200 200)"/><line x1="200" y1="14" x2="200" y2="24" transform="rotate(210 200 200)"/><line x1="200" y1="14" x2="200" y2="20" transform="rotate(213 200 200)"/><line x1="200" y1="14" x2="200" y2="20" transform="rotate(216 200 200)"/><line x1="200" y1="14" x2="200" y2="20" transform="rotate(219 200 200)"/><line x1="200" y1="14" x2="200" y2="20" transform="rotate(222 200 200)"/><line x1="200" y1="14" x2="200" y2="24" transform="rotate(225 200 200)"/><line x1="200" y1="14" x2="200" y2="20" transform="rotate(228 200 200)"/><line x1="200" y1="14" x2="200" y2="20" transform="rotate(231 200 200)"/><line x1="200" y1="14" x2="200" y2="20" transform="rotate(234 200 200)"/><line x1="200" y1="14" x2="200" y2="20" transform="rotate(237 200 200)"/><line x1="200" y1="14" x2="200" y2="24" transform="rotate(240 200 200)"/><line x1="200" y1="14" x2="200" y2="20" transform="rotate(243 200 200)"/><line x1="200" y1="14" x2="200" y2="20" transform="rotate(246 200 200)"/><line x1="200" y1="14" x2="200" y2="20" transform="rotate(249 200 200)"/><line x1="200" y1="14" x2="200" y2="20" transform="rotate(252 200 200)"/><line x1="200" y1="14" x2="200" y2="24" transform="rotate(255 200 200)"/><line x1="200" y1="14" x2="200" y2="20" transform="rotate(258 200 200)"/><line x1="200" y1="14" x2="200" y2="20" transform="rotate(261 200 200)"/><line x1="200" y1="14" x2="200" y2="20" transform="rotate(264 200 200)"/><line x1="200" y1="14" x2="200" y2="20" transform="rotate(267 200 200)"/><line x1="200" y1="14" x2="200" y2="24" transform="rotate(270 200 200)"/><line x1="200" y1="14" x2="200" y2="20" transform="rotate(273 200 200)"/><line x1="200" y1="14" x2="200" y2="20" transform="rotate(276 200 200)"/><line x1="200" y1="14" x2="200" y2="20" transform="rotate(279 200 200)"/><line x1="200" y1="14" x2="200" y2="20" transform="rotate(282 200 200)"/><line x1="200" y1="14" x2="200" y2="24" transform="rotate(285 200 200)"/><line x1="200" y1="14" x2="200" y2="20" transform="rotate(288 200 200)"/><line x1="200" y1="14" x2="200" y2="20" transform="rotate(291 200 200)"/><line x1="200" y1="14" x2="200" y2="20" transform="rotate(294 200 200)"/><line x1="200" y1="14" x2="200" y2="20" transform="rotate(297 200 200)"/><line x1="200" y1="14" x2="200" y2="24" transform="rotate(300 200 200)"/><line x1="200" y1="14" x2="200" y2="20" transform="rotate(303 200 200)"/><line x1="200" y1="14" x2="200" y2="20" transform="rotate(306 200 200)"/><line x1="200" y1="14" x2="200" y2="20" transform="rotate(309 200 200)"/><line x1="200" y1="14" x2="200" y2="20" transform="rotate(312 200 200)"/><line x1="200" y1="14" x2="200" y2="24" transform="rotate(315 200 200)"/><line x1="200" y1="14" x2="200" y2="20" transform="rotate(318 200 200)"/><line x1="200" y1="14" x2="200" y2="20" transform="rotate(321 200 200)"/><line x1="200" y1="14" x2="200" y2="20" transform="rotate(324 200 200)"/><line x1="200" y1="14" x2="200" y2="20" transform="rotate(327 200 200)"/><line x1="200" y1="14" x2="200" y2="24" transform="rotate(330 200 200)"/><line x1="200" y1="14" x2="200" y2="20" transform="rotate(333 200 200)"/><line x1="200" y1="14" x2="200" y2="20" transform="rotate(336 200 200)"/><line x1="200" y1="14" x2="200" y2="20" transform="rotate(339 200 200)"/><line x1="200" y1="14" x2="200" y2="20" transform="rotate(342 200 200)"/><line x1="200" y1="14" x2="200" y2="24" transform="rotate(345 200 200)"/><line x1="200" y1="14" x2="200" y2="20" transform="rotate(348 200 200)"/><line x1="200" y1="14" x2="200" y2="20" transform="rotate(351 200 200)"/><line x1="200" y1="14" x2="200" y2="20" transform="rotate(354 200 200)"/><line x1="200" y1="14" x2="200" y2="20" transform="rotate(357 200 200)"/><line x1="200" y1="112" x2="200" y2="136" transform="rotate(-75 200 176)"/><line x1="200" y1="120" x2="200" y2="136" transform="rotate(-65 200 176)"/><line x1="200" y1="112" x2="200" y2="136" transform="rotate(-55 200 176)"/><line x1="200" y1="120" x2="200" y2="136" transform="rotate(-45 200 176)"/><line x1="200" y1="112" x2="200" y2="136" transform="rotate(-35 200 176)"/><line x1="200" y1="120" x2="200" y2="136" transform="rotate(-25 200 176)"/><line x1="200" y1="112" x2="200" y2="136" transform="rotate(-15 200 176)"/><line x1="200" y1="120" x2="200" y2="136" transform="rotate(-5 200 176)"/><line x1="200" y1="112" x2="200" y2="136" transform="rotate(5 200 176)"/><line x1="200" y1="120" x2="200" y2="136" transform="rotate(15 200 176)"/><line x1="200" y1="112" x2="200" y2="136" transform="rotate(25 200 176)"/><line x1="200" y1="120" x2="200" y2="136" transform="rotate(35 200 176)"/><line x1="200" y1="112" x2="200" y2="136" transform="rotate(45 200 176)"/><line x1="200" y1="120" x2="200" y2="136" transform="rotate(55 200 176)"/><line x1="200" y1="112" x2="200" y2="136" transform="rotate(65 200 176)"/><line x1="200" y1="120" x2="200" y2="136" transform="rotate(75 200 176)"/><rect x="156" y="178" width="28" height="15"/><rect x="186" y="178" width="28" height="15"/><rect x="216" y="178" width="28" height="15"/><rect x="141" y="195" width="28" height="15"/><rect x="171" y="195" width="28" height="15"/><rect x="201" y="195" width="28" height="15"/><rect x="231" y="195" width="28" height="15"/><rect x="126" y="212" width="28" height="15"/><rect x="156" y="212" width="28" height="15"/><rect x="186" y="212" width="28" height="15"/><rect x="216" y="212" width="28" height="15"/><rect x="246" y="212" width="28" height="15"/><path d="M200 248c-22-12-48-12-70-2v34c22-10 48-10 70 2 22-12 48-12 70-2v-34c-22-10-48-10-70 2zM200 248v34"/></g>
+<defs><path id="tsealfoot" d="M50 200a150 150 0 0 1 300 0"/><path id="bsealfoot" d="M38 200a162 162 0 0 0 324 0"/></defs><g fill="#b79a5b" font-family="EB,Georgia,serif" font-size="23" letter-spacing="5" text-anchor="middle"><text><textPath href="#tsealfoot" startOffset="50%">BLOCK WALL STREET</textPath></text><text><textPath href="#bsealfoot" startOffset="50%">ACADEMY · CHICAGO</textPath></text></g></svg><p>BLOCK WALL STREET ACADEMY · CHICAGO</p><p class="bwsx-more"><a href="courses-BWSSite.html">All courses</a><a href="videos-BWSSite.html">Videos</a><a href="finflix-preview-BWSSite.html">FinFlix</a><a href="events-BWSSite.html">Events</a><a href="news-BWSSite.html">News</a><a href="e-books-BWSSite.html">E-Books</a><a href="consultations-BWSSite.html">Consultations</a><a href="degen-desk-BWSSite.html">Degen Desk</a><a href="midas-star-funding-BWSSite.html">Midas Star Funding</a><a href="newsletter-BWSSite.html">The Morning Brew</a><a href="schedule-BWSSite.html">Schedule a session</a><a href="donate-BWSSite.html">Support</a></p><p><a href="mailto:blockwallstreet638@gmail.com">blockwallstreet638@gmail.com</a></p><p>Block Wall Street provides education only. Nothing here is financial, legal or tax advice. &copy; 2027 Block Wall Street</p></div></body>
+</html>
