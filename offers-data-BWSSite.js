@@ -54,6 +54,42 @@ window.BWS_OFFERS = {
       "link": "https://buy.stripe.com/5kQ5kF0fe4qzbzocjm2sM1e",
       "cal": "https://calendly.com/blockwallstreet/bitcoin-bully-mentorship",
       "show": true
+    },
+    {
+      "title": "AI Setup Session",
+      "length": "1 hr",
+      "price": "$100",
+      "desc": "A 1-on-1 session to set up your AI assistant and learn to use it for your own tasks. You do the clicking, on your own accounts.",
+      "link": "",
+      "cal": "",
+      "show": true
+    },
+    {
+      "title": "AI Website Creation Session",
+      "length": "2 hr",
+      "price": "$150",
+      "desc": "A 1-on-1 session to plan your website and build a first version with AI.",
+      "link": "",
+      "cal": "",
+      "show": true
+    },
+    {
+      "title": "AI Market Data Agent Session",
+      "length": "2 hr",
+      "price": "$250",
+      "desc": "A 1-on-1 session to set up an agent that gathers prices and news and sends you alerts. Information only, not buy or sell advice.",
+      "link": "",
+      "cal": "",
+      "show": true
+    },
+    {
+      "title": "Intro To AI Crypto Agents",
+      "length": "1 hr",
+      "price": "$100",
+      "desc": "A 1-on-1 introduction to BankrBot and similar projects, including spending limits, scams and safety. We do not recommend tokens, trades or timing, and we never hold your keys or funds.",
+      "link": "",
+      "cal": "",
+      "show": true
     }
   ],
   "videos": [
